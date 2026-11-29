@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-11-28T19:05:12.548595+00:00",
+  "updated_at": "2026-11-29T01:26:35.414300+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
+    },
     {
       "source": "NPR",
       "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
@@ -12,24 +17,19 @@
       "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
     },
     {
-      "source": "NPR",
-      "title": "Perspective: A hero's name lives on",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on"
+      "source": "BBC News",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
