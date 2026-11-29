@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-29T01:26:35.414300+00:00",
+  "updated_at": "2026-11-29T07:27:44.753119+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    },
+    {
+      "source": "NPR",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
     {
       "source": "NPR",
       "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
     },
     {
-      "source": "NPR",
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
-    },
-    {
-      "source": "NPR",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+      "source": "BBC News",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
       "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
       "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
