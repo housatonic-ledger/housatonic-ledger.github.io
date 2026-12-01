@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-01T14:19:36.345769+00:00",
+  "updated_at": "2026-12-01T20:16:36.019914+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "Michael Caine has died at the age of 93. The British star beguiled audiences for decades",
+      "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+    },
+    {
+      "source": "NPR",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
+    },
     {
       "source": "NPR",
       "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
       "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
     },
     {
-      "source": "NPR",
-      "title": "How NPR's journalism sparked real-world impact in 2026",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories"
-    },
-    {
-      "source": "NPR",
-      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+      "source": "BBC News",
+      "title": "Suspicious package reported at RAF Molesworth",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Channel 4 board member resigns over Huw Edwards documentary",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "Jensen Huang denies giving sensitive information to alleged China spy before testimony",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
+      "title": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
