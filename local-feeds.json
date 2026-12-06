@@ -1,10 +1,22 @@
 {
-  "updated_at": "2026-12-05T20:30:10.582553+00:00",
+  "updated_at": "2026-12-06T07:34:54.596017+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
       "feed": "https://news.google.com/rss/search?q=%22Newtown%22%20Connecticut%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
+        {
+          "title": "Sandy Hook Elementary School shooting | Facts & Timeline",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Y3BqdHM0SVRPbFNCNjZXLWpmZElyVWJLMHFCLW8xRFNxRmJLb3hCXzdlRC1zamN3YlY1dUV3VVltYW55LUNzT0gxLUdCWUtCQ1RoWnFSYVFaekpkQV85QTRKTFNIWWkwakplc3dDdmNDRE5nUko5c2pn?oc=5",
+          "source": "Britannica",
+          "published_at": "2026-11-09T08:00:00+00:00"
+        },
+        {
+          "title": "Newtown High School (CT) Football",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTnpvWHVjYjNmSFIxNkx0dzJnTEVnajlzWlpEZE1aMTRVNHdqY01RaElMY2NwdHdzcXZjMFYzLTM5QUc3NUQ5eFoyMU9ZNlE3cmNnUDNnRW92NHZFZlR6SGJidWZEMkNxelI3Y093TlNjdw?oc=5",
+          "source": "MaxPreps",
+          "published_at": "2026-12-01T08:00:00+00:00"
+        },
         {
           "title": "Judge rejects Newtown’s reason for denying 300-apartment plan protected by CT affordable housing law",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcENvTmgxLXhtOEdlSDRxUWE2ZURLSXZBSG9jc1VxQXpIOERTeDJtRW9BSWMwb29XYkNtWmlMd3Z1SzgtVGJtOTE2VFpZenZ5V2tKUF9lSXYwM01hVHVXOTJlU3pkWElMT2t4dEpVNXE4eEM4cmo2NnVfUjNoZzhaNk9tLTlGeVdoLVhzbW0wbkV2QUE0RGRrdHVRM21xWl9QQi1tXw?oc=5",
@@ -12,21 +24,9 @@
           "published_at": "2026-11-10T08:00:00+00:00"
         },
         {
-          "title": "Newtown residents rally in support of assault weapons ban on eve of U.S. Supreme Court hearing",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE1acmRqRTlRN1NsTncySW9lRjJNbi0yTDJtaUZRcmlMSnRMVkFKRnR2WFNnX1VpbTRrRldVVmF6d19XeUdaWkpRUDBhTk5iOTRaWDBBM0w2YlNuYVc0aE4tQXdIZ0N6MTBPRHZTUmxud2RadkQzRE1PZU9RWlU5UUFjejBmRmdpdFpjR0J1enhLYkhBQk4xU2ZMWHBScU1fOTFnVDdwMEJuRjdqVmtmckZnVzVYNElOZC1XZEYwS0ZSU21h?oc=5",
-          "source": "New England News Collaborative",
-          "published_at": "2026-12-01T15:52:00+00:00"
-        },
-        {
           "title": "I-84 Lane Closures Planned In Newtown This Week",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWVaOVV3N3l5bjA2c04xbjhmMDY2UUNEbE1MSmgxMGJlQlR1T2JqREdLdnNucEc2TlBuUl8zaDJBeXc3bHpDdnB0Q1l1aWJBYmNsdE41X1FjVEJLMzlVZGQybTBKU09VSGFpdVlLb29YRzZFR2dqRFhaeU5GUVdQOGVDVQ?oc=5",
           "source": "Patch",
-          "published_at": "2026-11-10T08:00:00+00:00"
-        },
-        {
-          "title": "Elise Marie Frangione Obituary (2026) - Newtown, CT - Thomas M. Gallagher Funeral Home",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmdVYWFScGY5VjNWcmU0cVpJOEZlN0ZZdE82OWtWeV9IaVFCYzdvdUd0Ymt5RFVHajNiTmZTZWUyNDhhbkFTQnFjSGxyYTdfTGJzV0JneWN4Umc2UDc4UmFyN25BTDZYNlJoX2ZiVWVwQ0NBelJFYUVXX3Bhd1RVLW44X1k?oc=5",
-          "source": "Legacy obituary",
           "published_at": "2026-11-10T08:00:00+00:00"
         }
       ]
