@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-08T02:00:16.035699+00:00",
+  "updated_at": "2026-12-08T18:28:04.494049+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
       "feed": "https://news.google.com/rss/search?q=%22Newtown%22%20Connecticut%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
-        {
-          "title": "Sandy Hook Elementary School shooting | Facts & Timeline",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Y3BqdHM0SVRPbFNCNjZXLWpmZElyVWJLMHFCLW8xRFNxRmJLb3hCXzdlRC1zamN3YlY1dUV3VVltYW55LUNzT0gxLUdCWUtCQ1RoWnFSYVFaekpkQV85QTRKTFNIWWkwakplc3dDdmNDRE5nUko5c2pn?oc=5",
-          "source": "Britannica",
-          "published_at": "2026-11-09T08:00:00+00:00"
-        },
         {
           "title": "Newtown High School (CT) Football",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTnpvWHVjYjNmSFIxNkx0dzJnTEVnajlzWlpEZE1aMTRVNHdqY01RaElMY2NwdHdzcXZjMFYzLTM5QUc3NUQ5eFoyMU9ZNlE3cmNnUDNnRW92NHZFZlR6SGJidWZEMkNxelI3Y093TlNjdw?oc=5",
@@ -28,6 +22,12 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWVaOVV3N3l5bjA2c04xbjhmMDY2UUNEbE1MSmgxMGJlQlR1T2JqREdLdnNucEc2TlBuUl8zaDJBeXc3bHpDdnB0Q1l1aWJBYmNsdE41X1FjVEJLMzlVZGQybTBKU09VSGFpdVlLb29YRzZFR2dqRFhaeU5GUVdQOGVDVQ?oc=5",
           "source": "Patch",
           "published_at": "2026-11-10T08:00:00+00:00"
+        },
+        {
+          "title": "Newtown residents rally in support of assault weapons ban on eve of U.S. Supreme Court hearing",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDBmc0lNYXpNUDVGQkg1Zi1DczMwb3VKUGVZcnlPUjgyQ05MMTh4aHBCX1RCX3VQdUdoN0FmZFBpQkdFVEtNeXlhRjkwRG9tTzhEei1ZTlp3MU1pTEJFaXdiXy0xcXZZbk50Q3dmNnQxQjRub3NJcTN4dUM0T1YtalpkU2VpZkRsVGh3cXBaVFhOWm5wYnJSNUZuX25GaUY5aHlsYkplWlYxWlQ5MVpxM2dTX2RKVVFYaTBrUlJLNU5oYTVwRk0td0hjRkhrbzg?oc=5",
+          "source": "Connecticut Public",
+          "published_at": "2026-12-01T15:52:00+00:00"
         }
       ]
     },
@@ -36,28 +36,28 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Gail Wood retires after 45 years of working in Monroe",
+          "url": "https://themonroesun.com/gail-wood-retires-after-45-years-of-working-in-monroe/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-08T17:49:45+00:00"
+        },
+        {
+          "title": "Monroe Police Reports: Car crashes, warrant arrest, dog hit, Instagram threat",
+          "url": "https://themonroesun.com/monroe-police-reports-car-crashes-warrant-arrest-dog-hit-instagram-threat/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-08T16:39:19+00:00"
+        },
+        {
+          "title": "Menorah reminds us that miracles still happen",
+          "url": "https://themonroesun.com/menorah-reminds-us-that-miracles-still-happen/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-08T02:30:29+00:00"
+        },
+        {
           "title": "Championship game up next for Masuk football",
           "url": "https://themonroesun.com/championship-game-up-next-for-masuk-football/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-07T17:38:27+00:00"
-        },
-        {
-          "title": "Stepney Tree Lighting is all about community",
-          "url": "https://themonroesun.com/stepney-tree-lighting-is-all-about-community/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-07T03:55:00+00:00"
-        },
-        {
-          "title": "Santa leads the countdown for a Tree Lighting on the Monroe Green",
-          "url": "https://themonroesun.com/santa-leads-the-countdown-for-a-tree-lighting-on-the-monroe-green/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-06T21:08:39+00:00"
-        },
-        {
-          "title": "Cignoli to retire as director of Edith Wheeler Memorial Library",
-          "url": "https://themonroesun.com/cignoli-to-retire-as-director-of-edith-wheeler-memorial-library/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-05T17:59:47+00:00"
         }
       ]
     },
@@ -66,16 +66,16 @@
       "feed": "https://news.google.com/rss/search?q=%22Brookfield%22%20Connecticut%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
         {
+          "title": "Stephanie Sullivan Obituary (2026) - Brookfield, CT - Connecticut Post",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcHpzT292TC1sUUp5RkdkSGh0ZDNFUWYyOWJnaGNTSmRUWF9mOUU5d3EtRTlFRWZmT1UyOERNVEVxbFIwLUMtaWJnckZUVnhxOU1CLWxRY3c0YTZDaUhua2lyZEZpdU54UDdLbEYxVlZkY0lkcWRLcVhxc3RBVFpuaE9wTXE5WDUzcmZoZ2YtcTAwUQ?oc=5",
+          "source": "Legacy | Obituary",
+          "published_at": "2026-11-14T08:00:00+00:00"
+        },
+        {
           "title": "Multiple agencies serve search and arrest warrants for man accused of assault at Brookfield home",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmhhckJqdjZQaDdtaGdFM1J5ZVdMcHZKWXVWdGZySGRzdE1LSk5MVWx0Tm5NY1JXZlVuLVBHNGw1bHF0dGtKTEdWY0ZNWkFmWDZkTnFNOGtyMTdwZV9QdTh6bF9CTjJldlI3OWpRQ0lWcHQtYmJ5ODdaVkNOUW5yNUdBX2RDdjRZSUZmUzFadGpUbWw5R25XbmNjVThXOC0tRlFhbk5ucUZxMUNSOXdvbWlPOXlUaDBQ0gG-AUFVX3lxTE55OFRPUGNVS05qZnVwVVlyY2ZMSklWOUdId3dySE5oako2YXJQNmQyT3FDNlVyZFF4djNMTFplLWJpRV8yTjZZVS11b0lNejRDZDBVN0RIRS1CazV5TGJoYTlGQ3hWMi0teE95XzlWSDFCS3V1TUVTNktzekszR3FueDl0X2lUZUJTbm9uSVVzX3ltaDczd2JEZkFzVWpySWgzSWN2VENTbUJHdjVNN0lFSmdBWGtWVWNlWFV5NEE?oc=5",
           "source": "WTNH.com",
           "published_at": "2026-11-18T08:00:00+00:00"
-        },
-        {
-          "title": "Stephanie Sullivan Obituary (2026) - Brookfield, CT - Connecticut Post",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcHpzT292TC1sUUp5RkdkSGh0ZDNFUWYyOWJnaGNTSmRUWF9mOUU5d3EtRTlFRWZmT1UyOERNVEVxbFIwLUMtaWJnckZUVnhxOU1CLWxRY3c0YTZDaUhua2lyZEZpdU54UDdLbEYxVlZkY0lkcWRLcVhxc3RBVFpuaE9wTXE5WDUzcmZoZ2YtcTAwUQ?oc=5",
-          "source": "Legacy obituary",
-          "published_at": "2026-11-14T08:00:00+00:00"
         },
         {
           "title": "Brookfield Basketball Schedule",
