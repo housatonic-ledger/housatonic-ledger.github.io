@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:02:24.064184+00:00",
+  "updated_at": "2026-12-10T22:46:05.881263+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -18,16 +18,16 @@
           "published_at": "2026-12-01T08:00:00+00:00"
         },
         {
-          "title": "Judge rejects Newtown’s reason for denying 300-apartment plan protected by CT affordable housing law",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcENvTmgxLXhtOEdlSDRxUWE2ZURLSXZBSG9jc1VxQXpIOERTeDJtRW9BSWMwb29XYkNtWmlMd3Z1SzgtVGJtOTE2VFpZenZ5V2tKUF9lSXYwM01hVHVXOTJlU3pkWElMT2t4dEpVNXE4eEM4cmo2NnVfUjNoZzhaNk9tLTlGeVdoLVhzbW0wbkV2QUE0RGRrdHVRM21xWl9QQi1tXw?oc=5",
-          "source": "News-Times",
-          "published_at": "2026-11-10T08:00:00+00:00"
+          "title": "Head-On Crash In Newtown Sends At Least 1 To Hospital",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWxjN0VDSnFWbVNPSzVkU0xSTDVIT0V5MV80bU5jRnlhbnd6VmJzZzJSY3lyRmdmcUdsU0NYdnBpdFNvNk9qWkp4YWZmWEhvaVRUanF1OF80Q1RIOW1tRF9vTi1CeDhVWktkaWpvWG9YUmJWNldoTHdRQm1YaWRBaGc5RWdiUQ?oc=5",
+          "source": "Patch",
+          "published_at": "2026-11-20T08:00:00+00:00"
         },
         {
-          "title": "I-84 Lane Closures Planned In Newtown This Week",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWVaOVV3N3l5bjA2c04xbjhmMDY2UUNEbE1MSmgxMGJlQlR1T2JqREdLdnNucEc2TlBuUl8zaDJBeXc3bHpDdnB0Q1l1aWJBYmNsdE41X1FjVEJLMzlVZGQybTBKU09VSGFpdVlLb29YRzZFR2dqRFhaeU5GUVdQOGVDVQ?oc=5",
-          "source": "Patch",
-          "published_at": "2026-11-10T08:00:00+00:00"
+          "title": "Beverly Palo Obituary (2026) - Newtown, CT - Connecticut Post",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEZHTWtnODB6blVpLTlxWE03VEk1QzJzakpZTnhsODZyNUFKR19xN2hndi02V2g5bXNBM3lOdUZBZ1VOX3Bhd1NKRWhFNGR1U0VhWWdVcm12dnBhbGdKMEFVZk5mNmN0VXJQZzZRWWRMS0FGUzVyYnVtdDEtVjU4NWRCUW8ybXhNT0E?oc=5",
+          "source": "Legacy obituary",
+          "published_at": "2026-11-22T08:00:00+00:00"
         }
       ]
     },
@@ -35,6 +35,18 @@
       "name": "Monroe",
       "feed": "https://themonroesun.com/feed/",
       "items": [
+        {
+          "title": "Masuk’s All State swimmer Lena Savkovic made quite a splash",
+          "url": "https://themonroesun.com/masuks-all-state-swimmer-lena-savkovic-made-quite-a-splash/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-10T20:59:35+00:00"
+        },
+        {
+          "title": "Monroe man allegedly involved in a motor vehicle theft ring",
+          "url": "https://themonroesun.com/monroe-man-allegedly-involved-in-a-motor-vehicle-theft-ring/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-10T16:16:22+00:00"
+        },
         {
           "title": "Monroe’s Garder Road saga extended another month",
           "url": "https://themonroesun.com/monroes-garder-road-saga-extended-another-month/",
@@ -46,18 +58,6 @@
           "url": "https://themonroesun.com/gail-wood-retires-after-45-years-of-working-in-monroe/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-08T17:49:45+00:00"
-        },
-        {
-          "title": "Monroe Police Reports: Car crashes, warrant arrest, dog hit, Instagram threat",
-          "url": "https://themonroesun.com/monroe-police-reports-car-crashes-warrant-arrest-dog-hit-instagram-threat/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-08T16:39:19+00:00"
-        },
-        {
-          "title": "Menorah reminds us that miracles still happen",
-          "url": "https://themonroesun.com/menorah-reminds-us-that-miracles-still-happen/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-08T02:30:29+00:00"
         }
       ]
     },
@@ -96,6 +96,12 @@
       "feed": "https://southburyrecord.com/feed/",
       "items": [
         {
+          "title": "Holiday Concert in Southbury to Feature Danbury Music Centre’s Community Band",
+          "url": "https://southburyrecord.com/2026/12/10/holiday-concert-in-southbury-to-feature-danbury-music-centres-community-band/",
+          "source": "The Southbury Record",
+          "published_at": "2026-12-10T11:53:07+00:00"
+        },
+        {
           "title": "Dripability Brings Holiday Shopping and Community Events to Southbury",
           "url": "https://southburyrecord.com/2026/12/09/dripability-brings-holiday-shopping-and-community-events-to-southbury/",
           "source": "The Southbury Record",
@@ -112,12 +118,6 @@
           "url": "https://southburyrecord.com/2026/12/04/firefighters-respond-to-friday-afternoon-fire-in-heritage-village/",
           "source": "The Southbury Record",
           "published_at": "2026-12-04T21:55:36+00:00"
-        },
-        {
-          "title": "Southbury Selectmen Approve Proposal to Expand Property-Tax Relief for Veterans, Seniors",
-          "url": "https://southburyrecord.com/2026/12/04/southbury-selectmen-approve-proposal-to-expand-property-tax-relief-for-veterans-seniors/",
-          "source": "The Southbury Record",
-          "published_at": "2026-12-04T18:44:46+00:00"
         }
       ]
     }
