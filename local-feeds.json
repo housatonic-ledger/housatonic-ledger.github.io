@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:35:42.291357+00:00",
+  "updated_at": "2026-12-13T04:27:27.959616+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,28 +36,28 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Masuk football edged by Lyman Hall in close title game battle",
+          "url": "https://themonroesun.com/masuk-football-edged-by-lyman-hall-in-close-title-game-battle/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-12T20:46:50+00:00"
+        },
+        {
+          "title": "Masuk girls hockey co-op ready to defend title",
+          "url": "https://themonroesun.com/masuk-girls-hockey-co-op-ready-to-defend-title/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-12T15:01:13+00:00"
+        },
+        {
+          "title": "Close one for starters: Masuk girls edged in playoff-like battle",
+          "url": "https://themonroesun.com/close-one-for-starters-masuk-girls-edged-in-playoff-like-battle/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-12T14:44:14+00:00"
+        },
+        {
           "title": "Masuk girls basketball team packed with young Panthers, eager to compete",
           "url": "https://themonroesun.com/masuk-girls-basketball-team-packed-with-young-panthers-eager-to-compete/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-12T03:10:30+00:00"
-        },
-        {
-          "title": "John ‘Slugger’ Searles will be truly missed",
-          "url": "https://themonroesun.com/john-slugger-searles-will-be-truly-missed/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-12T02:51:57+00:00"
-        },
-        {
-          "title": "Facilities committee considers energy savings for Monroe’s schools",
-          "url": "https://themonroesun.com/facilities-committee-considers-energy-savings-for-monroes-schools/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-11T17:35:39+00:00"
-        },
-        {
-          "title": "‘The best Christmas present and ‘thanks’ for ‘giving’ I’ve ever had’",
-          "url": "https://themonroesun.com/the-best-christmas-present-and-thanks-for-giving-ive-ever-had/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-11T17:30:43+00:00"
         }
       ]
     },
