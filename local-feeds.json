@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:38:13.751701+00:00",
+  "updated_at": "2026-12-14T14:06:45.976925+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -18,16 +18,16 @@
           "published_at": "2026-12-11T13:27:00+00:00"
         },
         {
+          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5",
+          "source": "WCVB",
+          "published_at": "2026-12-14T10:55:00+00:00"
+        },
+        {
           "title": "Newtown High School (CT) Football",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTnpvWHVjYjNmSFIxNkx0dzJnTEVnajlzWlpEZE1aMTRVNHdqY01RaElMY2NwdHdzcXZjMFYzLTM5QUc3NUQ5eFoyMU9ZNlE3cmNnUDNnRW92NHZFZlR6SGJidWZEMkNxelI3Y093TlNjdw?oc=5",
           "source": "MaxPreps",
           "published_at": "2026-12-01T08:00:00+00:00"
-        },
-        {
-          "title": "Inmate dies after medical emergency at Newtown prison: CT DOC",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEtzRFg0R1VFbF9CVTYtaXJ5ejI4Ti0yUE1oU0J4b21BZVhlN0drV3dNX0RXVnQ4d3JaZDRlRGQyVlNLaU51c0FGendEd25JUDUtYzdqVF80cWduZlRyc1NZNTlGZ2NldmlnTVBHZm1fTVVxYkRNZ1Rxc3BOVVJNLThxN3Zybkl4YTM0YTdWLXZkZ1hLYk10Y0NsVzdSclhvRllfQmhDZXdka2l4LW42ZHFUZDhjR2VMMldDdHdKdVA5OWZDdUcxUVQwNjduMHJubnAycDdR?oc=5",
-          "source": "fox61.com",
-          "published_at": "2026-12-11T22:36:00+00:00"
         }
       ]
     },
@@ -72,6 +72,12 @@
           "published_at": "2026-12-11T15:17:41+00:00"
         },
         {
+          "title": "Man arrested after shooting at Brookfield shopping plaza",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWl4RE1QZTVFcExBOWZEQm9GcW8tSENPdEJoNzg3T3diU25GcUdCay1mVWV3VjNvSkt4N1FJcTZGN2lybk4yS1FKdWQ2ei15UEZBZ0xuU1l4eGtCOHdLVUhIUF8tQVYwUlRrcnN5alA1ZDZndlY3R1E0YVlRbGJydlNQdk5wRUVoRzhXTkFBOFl3NUJvZk9mOE0tUW9LOFZkb3B3cklBRERBZVFCVXBqa2EzUThESTE4RExyWHR30gHDAUFVX3lxTE1XS0d6d0hnOWxYTDVuUmZVMXlWbU1Tdm5UV3dLUGctd1hIVEwzRGQyUXhiUE9zSFNNWGlDWGduMWhxZFFLX3ZBOXdqTUVnMy1MWGtDUmRJVUNlNkZOdWRlWU1Yc1pKdFRLYkR4ZGJOZ3Z0TWtUUW0welkzdENtQk4xS3JHcU5IRHU3TE5fVUwzVERWSTQ3VThXSHBrd1FlMXZXeXdiMWJYaEhSRHd3aVpTMWpYSFFNZHNERjJZN1NtR0Y3OA?oc=5",
+          "source": "WTNH.com",
+          "published_at": "2026-12-10T22:29:38+00:00"
+        },
+        {
           "title": "1 Hospitalized After Shooting In Parking Lot: Brookfield Police",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEt6cWdSb2FaU092YXhYVlVYTWRrbW5kZEUxOExvVUtjZXh5Vm5lZXRxcmFUU3ZUazBxM1Nnc3dYaHJzeDlRSXpXMXBDRlRPNkNyb0JURW4ydDJyNG1Kd2dwVG5zQmY2VGhweWJfWDVrZU9tSWxfTEptY2pIZVFxRlRMZm5raFpxc1N4eXBPendXTzNh0gG3AUFVX3lxTFBmM0lBUk1nMnVLOV95MGt5WlhIOFNMTXA2eGN6OThOQmxVRWhTLWoxRnVMekN2eWNtZzdDY3ZRM2FTeERYclNmdlJERU5WVlhQeC1EcnVyUW00dUg0a2Q4Z1dsdGw0OF9FWTlhYkJ5M2N2ZWljY0VYUWhtNXdkYWZNLWFrMGI3RDRWZHJ6TGlzWTl6TXV4UGFwNU1abnZpZjc4czh1V3lkUEtaZ1pZY2N6cnlsdEJGVQ?oc=5",
           "source": "Patch",
@@ -82,12 +88,6 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelNoM2ZGRVhGeHVhb0ktRDR2U3kxcTRmMDBUQ1lEa3dkWUNsYWNZamFmS2ptZHVQX1luQ1JwRzhSZno2WUQyNklVc01Td21ibHRic2FZY1cwZ0ZZcFRSQ0wzMjdHZk54R0FnanFhLVNrM3h3M0twU0cyR3QwOG5CRXdyUkxBOGZHZ2dNOHpUS1JVenM?oc=5",
           "source": "WFSB",
           "published_at": "2026-12-10T23:08:00+00:00"
-        },
-        {
-          "title": "Man arrested after shooting at Brookfield shopping plaza",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWl4RE1QZTVFcExBOWZEQm9GcW8tSENPdEJoNzg3T3diU25GcUdCay1mVWV3VjNvSkt4N1FJcTZGN2lybk4yS1FKdWQ2ei15UEZBZ0xuU1l4eGtCOHdLVUhIUF8tQVYwUlRrcnN5alA1ZDZndlY3R1E0YVlRbGJydlNQdk5wRUVoRzhXTkFBOFl3NUJvZk9mOE0tUW9LOFZkb3B3cklBRERBZVFCVXBqa2EzUThESTE4RExyWHR30gHDAUFVX3lxTE1XS0d6d0hnOWxYTDVuUmZVMXlWbU1Tdm5UV3dLUGctd1hIVEwzRGQyUXhiUE9zSFNNWGlDWGduMWhxZFFLX3ZBOXdqTUVnMy1MWGtDUmRJVUNlNkZOdWRlWU1Yc1pKdFRLYkR4ZGJOZ3Z0TWtUUW0welkzdENtQk4xS3JHcU5IRHU3TE5fVUwzVERWSTQ3VThXSHBrd1FlMXZXeXdiMWJYaEhSRHd3aVpTMWpYSFFNZHNERjJZN1NtR0Y3OA?oc=5",
-          "source": "WTNH.com",
-          "published_at": "2026-12-10T22:29:38+00:00"
         }
       ]
     },
