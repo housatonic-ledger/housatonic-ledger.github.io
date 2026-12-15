@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:06:45.976925+00:00",
+  "updated_at": "2026-12-15T13:57:00.491648+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -18,16 +18,16 @@
           "published_at": "2026-12-11T13:27:00+00:00"
         },
         {
-          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5",
-          "source": "WCVB",
-          "published_at": "2026-12-14T10:55:00+00:00"
-        },
-        {
           "title": "Newtown High School (CT) Football",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTnpvWHVjYjNmSFIxNkx0dzJnTEVnajlzWlpEZE1aMTRVNHdqY01RaElMY2NwdHdzcXZjMFYzLTM5QUc3NUQ5eFoyMU9ZNlE3cmNnUDNnRW92NHZFZlR6SGJidWZEMkNxelI3Y093TlNjdw?oc=5",
           "source": "MaxPreps",
           "published_at": "2026-12-01T08:00:00+00:00"
+        },
+        {
+          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5",
+          "source": "WCVB",
+          "published_at": "2026-12-14T13:43:00+00:00"
         }
       ]
     },
@@ -36,28 +36,28 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Monroe Summer Orchestra to perform ‘Scenic Stars’ at Masuk Dec. 20",
+          "url": "https://themonroesun.com/monroe-summer-orchestra-to-perform-scenic-stars-at-masuk-dec-20/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-15T03:17:58+00:00"
+        },
+        {
+          "title": "Robert L. Dages to be remembered as a devoted family man",
+          "url": "https://themonroesun.com/robert-l-dages-to-be-remembered-as-a-devoted-family-man/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-14T23:48:39+00:00"
+        },
+        {
+          "title": "Monroe Police Reports: Tesla self-drive misses stop sign …",
+          "url": "https://themonroesun.com/monroe-police-reports-tesla-self-drive-misses-stop-sign/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-14T15:35:59+00:00"
+        },
+        {
           "title": "Masuk football edged by Lyman Hall in close title game battle",
           "url": "https://themonroesun.com/masuk-football-edged-by-lyman-hall-in-close-title-game-battle/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-12T20:46:50+00:00"
-        },
-        {
-          "title": "Masuk girls hockey co-op ready to defend title",
-          "url": "https://themonroesun.com/masuk-girls-hockey-co-op-ready-to-defend-title/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-12T15:01:13+00:00"
-        },
-        {
-          "title": "Close one for starters: Masuk girls edged in playoff-like battle",
-          "url": "https://themonroesun.com/close-one-for-starters-masuk-girls-edged-in-playoff-like-battle/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-12T14:44:14+00:00"
-        },
-        {
-          "title": "Masuk girls basketball team packed with young Panthers, eager to compete",
-          "url": "https://themonroesun.com/masuk-girls-basketball-team-packed-with-young-panthers-eager-to-compete/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-12T03:10:30+00:00"
         }
       ]
     },
@@ -65,6 +65,12 @@
       "name": "Brookfield",
       "feed": "https://news.google.com/rss/search?q=%22Brookfield%22%20Connecticut%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
+        {
+          "title": "1 Hospitalized After Shooting In Parking Lot: Brookfield Police",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEt6cWdSb2FaU092YXhYVlVYTWRrbW5kZEUxOExvVUtjZXh5Vm5lZXRxcmFUU3ZUazBxM1Nnc3dYaHJzeDlRSXpXMXBDRlRPNkNyb0JURW4ydDJyNG1Kd2dwVG5zQmY2VGhweWJfWDVrZU9tSWxfTEptY2pIZVFxRlRMZm5raFpxc1N4eXBPendXTzNh0gG3AUFVX3lxTFBmM0lBUk1nMnVLOV95MGt5WlhIOFNMTXA2eGN6OThOQmxVRWhTLWoxRnVMekN2eWNtZzdDY3ZRM2FTeERYclNmdlJERU5WVlhQeC1EcnVyUW00dUg0a2Q4Z1dsdGw0OF9FWTlhYkJ5M2N2ZWljY0VYUWhtNXdkYWZNLWFrMGI3RDRWZHJ6TGlzWTl6TXV4UGFwNU1abnZpZjc4czh1V3lkUEtaZ1pZY2N6cnlsdEJGVQ?oc=5",
+          "source": "Patch",
+          "published_at": "2026-12-10T22:48:05+00:00"
+        },
         {
           "title": "Man arrested after parking lot shooting in Brookfield that left one injured",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemVGWnlqSFpGMmE0UWdYS1FrTVV6OW5DdU9OajVHSF9YZURiTDVyU19XM1FNaklJSUVWSEgzbVBYREFrMmxkX3hHMTc5dTNHTURlUWNCaGVpX0dZcnJsS2Rkb3VxdjkxQWY2X25YUFRXLU0tTjMtbW9URkpud2FkY2tETkpuVnlPQXdMaWN1aFVUdHRTbnBhNVN1NlJkdFpiVkZnaHRfRWEtcFZCRnVtdXA2bGdZQdIBvgFBVV95cUxQb1RwMmRmYU9FRENsNkhTeVhMeXJKcVZyU0txR0ZOczI5bWZkWG1EcW5GMUhKd3VjZmdWS1RhNFZQaWRsSk9Hc3NScGIydTk2d09UcVVTckFDNFVLMFZkZThGSU5IeXpjcTEzbi1BTjNuX3MzaHhJV3BCN29XTmFtd1QzbkJKQ1hnZHhWVnNMSHRKSTBlSnpyMHZ1cTB4TXNWbG1VOFNacXNrdklJQ2xUbV9yeXVCaHZ6Nm9VaGpR?oc=5",
@@ -78,12 +84,6 @@
           "published_at": "2026-12-10T22:29:38+00:00"
         },
         {
-          "title": "1 Hospitalized After Shooting In Parking Lot: Brookfield Police",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEt6cWdSb2FaU092YXhYVlVYTWRrbW5kZEUxOExvVUtjZXh5Vm5lZXRxcmFUU3ZUazBxM1Nnc3dYaHJzeDlRSXpXMXBDRlRPNkNyb0JURW4ydDJyNG1Kd2dwVG5zQmY2VGhweWJfWDVrZU9tSWxfTEptY2pIZVFxRlRMZm5raFpxc1N4eXBPendXTzNh0gG3AUFVX3lxTFBmM0lBUk1nMnVLOV95MGt5WlhIOFNMTXA2eGN6OThOQmxVRWhTLWoxRnVMekN2eWNtZzdDY3ZRM2FTeERYclNmdlJERU5WVlhQeC1EcnVyUW00dUg0a2Q4Z1dsdGw0OF9FWTlhYkJ5M2N2ZWljY0VYUWhtNXdkYWZNLWFrMGI3RDRWZHJ6TGlzWTl6TXV4UGFwNU1abnZpZjc4czh1V3lkUEtaZ1pZY2N6cnlsdEJGVQ?oc=5",
-          "source": "Patch",
-          "published_at": "2026-12-10T22:48:05+00:00"
-        },
-        {
           "title": "Brookfield police respond to disturbance with gunshot wound",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelNoM2ZGRVhGeHVhb0ktRDR2U3kxcTRmMDBUQ1lEa3dkWUNsYWNZamFmS2ptZHVQX1luQ1JwRzhSZno2WUQyNklVc01Td21ibHRic2FZY1cwZ0ZZcFRSQ0wzMjdHZk54R0FnanFhLVNrM3h3M0twU0cyR3QwOG5CRXdyUkxBOGZHZ2dNOHpUS1JVenM?oc=5",
           "source": "WFSB",
@@ -95,6 +95,12 @@
       "name": "Southbury",
       "feed": "https://southburyrecord.com/feed/",
       "items": [
+        {
+          "title": "Southbury Residents Can Access Home Energy Evaluations Through State Program",
+          "url": "https://southburyrecord.com/2026/12/15/southbury-residents-can-access-home-energy-evaluations-through-state-program/",
+          "source": "The Southbury Record",
+          "published_at": "2026-12-15T13:08:26+00:00"
+        },
         {
           "title": "Pomperaug’s Historic Season Ends in Class MM Championship Loss",
           "url": "https://southburyrecord.com/2026/12/13/pomperaugs-historic-season-ends-in-class-mm-championship-loss/",
@@ -112,12 +118,6 @@
           "url": "https://southburyrecord.com/2026/12/10/holiday-concert-in-southbury-to-feature-danbury-music-centres-community-band/",
           "source": "The Southbury Record",
           "published_at": "2026-12-10T11:53:07+00:00"
-        },
-        {
-          "title": "Dripability Brings Holiday Shopping and Community Events to Southbury",
-          "url": "https://southburyrecord.com/2026/12/09/dripability-brings-holiday-shopping-and-community-events-to-southbury/",
-          "source": "The Southbury Record",
-          "published_at": "2026-12-09T15:16:26+00:00"
         }
       ]
     }
