@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:06:44.913676+00:00",
+  "updated_at": "2026-12-17T22:05:58.407154+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,6 +36,12 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Talented relay teams a strength as Masuk embarks on swim and dive season",
+          "url": "https://themonroesun.com/talented-relay-teams-a-strength-as-masuk-embarks-on-swim-and-dive-season/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-17T16:37:06+00:00"
+        },
+        {
           "title": "Monroe Police Reports: A rowdy party guest, stolen credit cards …",
           "url": "https://themonroesun.com/monroe-police-reports-a-rowdy-party-guest-stolen-credit-cards/",
           "source": "The Monroe Sun",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/audrey-heim-will-be-deeply-missed-by-all-who-knew-and-loved-her/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-15T19:22:56+00:00"
-        },
-        {
-          "title": "Monroe Summer Orchestra to perform ‘Scenic Stars’ at Masuk Dec. 20",
-          "url": "https://themonroesun.com/monroe-summer-orchestra-to-perform-scenic-stars-at-masuk-dec-20/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-15T03:17:58+00:00"
         }
       ]
     },
@@ -84,10 +84,10 @@
           "published_at": "2026-12-10T22:29:38+00:00"
         },
         {
-          "title": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWlZUDNLZHdYak52LXJ1X0kyOVllcnM0aWlXZmEzakk3WklrU3ZnZW0tN0dtUnpIYmF6TENPQWF3elVxeUFTd2p3T1pjZFJVaE9VQUxfN2pXTnFpb0hsaXY1S25DeXpoUlpST2pacHBFRFVSSFJBS19ENWJ2RVd2N0lGRWdvSmxBX2NGRHVNa21EWFZ5bmNnbElxLVVHdkw1VmRsWA?oc=5",
-          "source": "New Haven Register",
-          "published_at": "2026-12-11T14:37:24+00:00"
+          "title": "Brookfield man charged with second-degree assault with firearm in Candlewood Lake Road shooting",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdktIUGNFY0ctci14UWdVc0F6X0RkMDVYWXBXTVlqX1I5cVU4VDcyVDdYVEZZRkY3UVVsNzlXNmd1SGcwX01sUVZtaWk3M0dkcDh5RzBZTFVmY2ZWRDRFME80cy1Lb3BnZnFHd0V2V1lIN0pncmE4OVRQZzJEbUctRExncUVUNVZLeTRzYXdOQ2FPQkcxZ2JrdWFWLUx5NnlaM0x4MDJmZWVPcWJkelM5SVF2WjV1Q1o0bUtZak1uNlp0MGZmdUpmWnl3NC10VmtWTzE4cWdocVY?oc=5",
+          "source": "fox61.com",
+          "published_at": "2026-12-11T02:30:00+00:00"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "Southbury",
       "feed": "https://southburyrecord.com/feed/",
       "items": [
+        {
+          "title": "Car Crashes Into Commercial Building on Main Street South",
+          "url": "https://southburyrecord.com/2026/12/17/car-crashes-into-commercial-building-on-main-street-south/",
+          "source": "The Southbury Record",
+          "published_at": "2026-12-17T18:14:33+00:00"
+        },
         {
           "title": "Southbury Author Earns USGA’s Highest Honor in Golf Literature",
           "url": "https://southburyrecord.com/2026/12/16/southbury-author-earns-usgas-highest-honor-in-golf-literature/",
@@ -112,12 +118,6 @@
           "url": "https://southburyrecord.com/2026/12/15/southbury-residents-can-access-home-energy-evaluations-through-state-program/",
           "source": "The Southbury Record",
           "published_at": "2026-12-15T13:08:26+00:00"
-        },
-        {
-          "title": "Pomperaug’s Historic Season Ends in Class MM Championship Loss",
-          "url": "https://southburyrecord.com/2026/12/13/pomperaugs-historic-season-ends-in-class-mm-championship-loss/",
-          "source": "The Southbury Record",
-          "published_at": "2026-12-13T17:37:31+00:00"
         }
       ]
     }
