@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-17T22:05:58.354481+00:00",
+  "updated_at": "2026-12-18T05:24:19.583542+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
     {
       "source": "NPR",
       "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
@@ -10,11 +15,6 @@
       "source": "NPR",
       "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-    },
-    {
-      "source": "NPR",
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
     },
     {
       "source": "BBC News",
