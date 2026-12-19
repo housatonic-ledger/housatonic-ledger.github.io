@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-18T21:59:32.368102+00:00",
+  "updated_at": "2026-12-19T05:14:20.982521+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+    },
     {
       "source": "NPR",
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -12,24 +17,19 @@
       "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
     },
     {
-      "source": "NPR",
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+      "source": "BBC News",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
