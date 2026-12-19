@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:09:28.485610+00:00",
+  "updated_at": "2026-12-19T17:05:56.334998+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -9,7 +9,7 @@
           "title": "Newtown families and survivors work toward healing 14 years after Sandy Hook shooting",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWVg1cFVWSTVRemQzLVdTWXJWSmwxcU4wdjBhekoxTGNac3ZxU3V3aVA0TFhpYlhyVXE1MkszYm5HSk1hOXFNS1VJQld1Q0NaQ0x5eHd2TG01YmhvMjhCV3JSVWlETkthOUJZNC13WlZpMXdJYkxZSTFzdWVZUnFIUThlUjRwTFBab0dITjlSYlF3Q1p1M3N6QnluMzE1VlVmZ3hNWjJRVnRFZ1c2bkRFd0sxQ0U4Yzho?oc=5",
           "source": "Connecticut Public",
-          "published_at": "2026-12-11T13:27:00+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "1 Dead, 1 Injured In Head-On Crash In Newtown: Police",
@@ -36,28 +36,28 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
-          "title": "Aubuchon Ace Hardware celebrates grand opening of its new Monroe home",
-          "url": "https://themonroesun.com/aubuchon-ace-hardware-celebrates-grand-opening-of-its-new-monroe-home/",
+          "title": "Masuk swim and dive team begins season",
+          "url": "https://themonroesun.com/masuk-swim-and-dive-team-begins-season/",
           "source": "The Monroe Sun",
-          "published_at": "2026-12-18T21:54:22+00:00"
+          "published_at": "2026-12-19T15:58:55+00:00"
         },
         {
-          "title": "Talented relay teams a strength as Masuk embarks on swim and dive season",
-          "url": "https://themonroesun.com/talented-relay-teams-a-strength-as-masuk-embarks-on-swim-and-dive-season/",
+          "title": "Masuk girls basketball gets first two wins",
+          "url": "https://themonroesun.com/masuk-girls-basketball-gets-first-two-wins/",
           "source": "The Monroe Sun",
-          "published_at": "2026-12-17T16:37:06+00:00"
+          "published_at": "2026-12-19T15:47:20+00:00"
         },
         {
-          "title": "Monroe Police Reports: A rowdy party guest, stolen credit cards …",
-          "url": "https://themonroesun.com/monroe-police-reports-a-rowdy-party-guest-stolen-credit-cards/",
+          "title": "Masuk boys basketball gets season underway",
+          "url": "https://themonroesun.com/masuk-boys-basketball-gets-season-underway/",
           "source": "The Monroe Sun",
-          "published_at": "2026-12-16T19:01:09+00:00"
+          "published_at": "2026-12-19T15:42:16+00:00"
         },
         {
-          "title": "Zoning board approves permanent training structure for Monroe police, SWERT",
-          "url": "https://themonroesun.com/zoning-board-approves-permanent-training-structure-for-monroe-police-swert/",
+          "title": "Masuk hockey team ready for opening puck drop",
+          "url": "https://themonroesun.com/masuk-hockey-team-ready-for-opening-puck-drop/",
           "source": "The Monroe Sun",
-          "published_at": "2026-12-15T21:22:00+00:00"
+          "published_at": "2026-12-19T15:35:46+00:00"
         }
       ]
     },
@@ -96,6 +96,12 @@
       "feed": "https://southburyrecord.com/feed/",
       "items": [
         {
+          "title": "Pomperaug Rallies from 14-Point Deficit to Beat Watertown in Season Opener",
+          "url": "https://southburyrecord.com/2026/12/19/pomperaug-rallies-from-14-point-deficit-to-beat-watertown-in-season-opener/",
+          "source": "The Southbury Record",
+          "published_at": "2026-12-19T16:49:44+00:00"
+        },
+        {
           "title": "Settlers Park Parking Project Sent to Budget Process After Funding Debate",
           "url": "https://southburyrecord.com/2026/12/17/settlers-park-parking-project-sent-to-budget-process-after-funding-debate/",
           "source": "The Southbury Record",
@@ -112,12 +118,6 @@
           "url": "https://southburyrecord.com/2026/12/16/southbury-author-earns-usgas-highest-honor-in-golf-literature/",
           "source": "The Southbury Record",
           "published_at": "2026-12-16T13:32:25+00:00"
-        },
-        {
-          "title": "Collection of Wallace Nutting Photographs Finds Home at Town Hall",
-          "url": "https://southburyrecord.com/2026/12/15/collection-of-wallace-nutting-photographs-finds-home-at-town-hall/",
-          "source": "The Southbury Record",
-          "published_at": "2026-12-15T23:03:13+00:00"
         }
       ]
     }
