@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:01:41.461916+00:00",
+  "updated_at": "2026-12-22T23:07:33.109254+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -12,16 +12,16 @@
           "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
-          "title": "1 Dead, 1 Injured In Head-On Crash In Newtown: Police",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaQBQVVfeXFMUGczSG5Bc3NHaXlhemYyTVRoWUlQZ1Y0R293WmQwRXN6OFB2NHJWSkZDWG02M29QQy0zNWxHc2V5aERicURSb09kd1JmZkIzbW1iLW9fSEtSTkNkVlFURmw5d3B5a3Z0RjdtZDRLcDIyZ2dGbnBzdktXX21qV2ZTZjdUVnlPeUFuWkVmdVRKZFNReTFuZDJXU0liRkpTeTlmZE53RE4?oc=5",
-          "source": "Patch",
-          "published_at": "2026-12-15T16:48:42+00:00"
-        },
-        {
           "title": "Michael William \"Mike\" Gottschalk Obituary (2026) - Newtown, CT - Honan Funeral Home - Newtown",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFIxU2dwbUF1UXYxWTNHaDNlUmNQYWtwdUstSUhEb09raUFscEVDMjdkSDc3b3JOSkE0c1AzV0F2b3JjbzBZRkRUZGtsMUZJYnRJNzYwVVZ5YTlZakpYUGZ6T1MtWU5pMFFKRFIwdXRhNGdQQWpDNVYxUGZTTFdWMVVnNmZCeXBQ?oc=5",
           "source": "Legacy | Obituary",
           "published_at": "2026-11-24T08:00:00+00:00"
+        },
+        {
+          "title": "1 Dead, 1 Injured In Head-On Crash In Newtown: Police",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaQBQVVfeXFMUGczSG5Bc3NHaXlhemYyTVRoWUlQZ1Y0R293WmQwRXN6OFB2NHJWSkZDWG02M29QQy0zNWxHc2V5aERicURSb09kd1JmZkIzbW1iLW9fSEtSTkNkVlFURmw5d3B5a3Z0RjdtZDRLcDIyZ2dGbnBzdktXX21qV2ZTZjdUVnlPeUFuWkVmdVRKZFNReTFuZDJXU0liRkpTeTlmZE53RE4?oc=5",
+          "source": "Patch",
+          "published_at": "2026-12-15T16:48:42+00:00"
         },
         {
           "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
@@ -35,6 +35,12 @@
       "name": "Monroe",
       "feed": "https://themonroesun.com/feed/",
       "items": [
+        {
+          "title": "Town officials attend Kobza’s budget presentation for Monroe’s schools",
+          "url": "https://themonroesun.com/town-officials-attend-kobzas-budget-presentation-for-monroes-schools/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-22T16:17:32+00:00"
+        },
         {
           "title": "Video: Monroe Summer Orchestra performs ‘Sleigh Ride’",
           "url": "https://themonroesun.com/video-monroe-summer-orchestra-performs-sleigh-ride/",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/masuk-swim-and-dive-team-begins-season/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-19T15:58:55+00:00"
-        },
-        {
-          "title": "Masuk girls basketball gets first two wins",
-          "url": "https://themonroesun.com/masuk-girls-basketball-gets-first-two-wins/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-19T15:47:20+00:00"
         }
       ]
     },
@@ -69,7 +69,7 @@
           "title": "Man arrested after parking lot shooting in Brookfield that left one injured",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemVGWnlqSFpGMmE0UWdYS1FrTVV6OW5DdU9OajVHSF9YZURiTDVyU19XM1FNaklJSUVWSEgzbVBYREFrMmxkX3hHMTc5dTNHTURlUWNCaGVpX0dZcnJsS2Rkb3VxdjkxQWY2X25YUFRXLU0tTjMtbW9URkpud2FkY2tETkpuVnlPQXdMaWN1aFVUdHRTbnBhNVN1NlJkdFpiVkZnaHRfRWEtcFZCRnVtdXA2bGdZQdIBvgFBVV95cUxQb1RwMmRmYU9FRENsNkhTeVhMeXJKcVZyU0txR0ZOczI5bWZkWG1EcW5GMUhKd3VjZmdWS1RhNFZQaWRsSk9Hc3NScGIydTk2d09UcVVTckFDNFVLMFZkZThGSU5IeXpjcTEzbi1BTjNuX3MzaHhJV3BCN29XTmFtd1QzbkJKQ1hnZHhWVnNMSHRKSTBlSnpyMHZ1cTB4TXNWbG1VOFNacXNrdklJQ2xUbV9yeXVCaHZ6Nm9VaGpR?oc=5",
           "source": "NBC Connecticut",
-          "published_at": "2026-12-11T15:17:41+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "Brookfield man charged with second-degree assault with firearm in Candlewood Lake Road shooting",
