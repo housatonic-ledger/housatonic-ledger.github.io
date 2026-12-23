@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:07:33.109254+00:00",
+  "updated_at": "2026-12-23T06:01:17.303289+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,6 +36,12 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Monroe Police Reports: DUI outside McDonald’s, 2nd arrest in Goodwill Store theft",
+          "url": "https://themonroesun.com/monroe-police-reports-dui-outside-mcdonalds-2nd-arrest-in-goodwill-store-theft/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-23T04:57:40+00:00"
+        },
+        {
           "title": "Town officials attend Kobza’s budget presentation for Monroe’s schools",
           "url": "https://themonroesun.com/town-officials-attend-kobzas-budget-presentation-for-monroes-schools/",
           "source": "The Monroe Sun",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/masuk-grad-finds-love-makes-new-life-in-southern-italy/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-20T01:55:18+00:00"
-        },
-        {
-          "title": "Masuk swim and dive team begins season",
-          "url": "https://themonroesun.com/masuk-swim-and-dive-team-begins-season/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-19T15:58:55+00:00"
         }
       ]
     },
