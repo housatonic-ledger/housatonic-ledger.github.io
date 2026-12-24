@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:54:18.614937+00:00",
+  "updated_at": "2026-12-24T22:55:50.027880+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -12,10 +12,10 @@
           "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
-          "title": "'Missing And Endangered' Teen Sought By Newtown Police",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUZzcDUtdEY5dXI4SlJsVGtjY3Nxdzl4Vm1KVkFRWVM3RjkyM1Z3NndEZ0N3SklUdngxTXd4X2pqbmd5QUVsMUxNT3I5OVpxdFItR3JTN254dUU5Qkh4MEVnb2pyVjRwT3NXa0NtaThWWXh2endjR2pPUzBfQTJSbjZFLVdBREhh0gGmAUFVX3lxTE5nYUFqYjFOZ0pab1l3eU1PaHhmakYzTkFmeUpfVl9LWUxDTEZXeHA0eEVRWldhQnpCRzM5TDhoQnM2a1lTUGp4aC1qSWJNSHJ4eHVCMllvZGw1ZGNWX2ZiR2NuWHJLZzN0cElCcS0taVJ5Q3V5UndoNi03ODAtdmtjN0Zzc1RYR3YzNm9lUjZoeXRjQzVWTGYwZk05dmIyTTkxbnRBdEE?oc=5",
+          "title": "1 Dead, 1 Injured In Head-On Crash In Newtown: Police",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEc?oc=5",
           "source": "Patch",
-          "published_at": "2026-12-21T19:51:07+00:00"
+          "published_at": "2026-12-15T08:00:00+00:00"
         },
         {
           "title": "Elaine Williams Obituary (2026) - Newtown, CT - Connecticut Post",
@@ -36,6 +36,18 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Scott breaks long jump record at Hillhouse Invitational Indoor Track Meet",
+          "url": "https://themonroesun.com/scott-breaks-long-jump-record-at-hillhouse-invitational-indoor-track-meet/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-24T22:02:36+00:00"
+        },
+        {
+          "title": "Power being restored, roads reopened in Monroe on Christmas Eve",
+          "url": "https://themonroesun.com/power-being-restored-roads-reopened-in-monroe-on-christmas-eve/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-24T20:54:55+00:00"
+        },
+        {
           "title": "Masuk boys basketball team’s tremendous comeback effort falls just short",
           "url": "https://themonroesun.com/masuk-boys-basketball-teams-tremendous-comeback-effort-falls-just-short/",
           "source": "The Monroe Sun",
@@ -46,18 +58,6 @@
           "url": "https://themonroesun.com/cybarts-natural-hat-trick-lifts-masuk-hockey-team-to-victory/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-24T03:22:52+00:00"
-        },
-        {
-          "title": "Monroe Police Reports: DUI outside McDonald’s, 2nd arrest in Goodwill Store theft",
-          "url": "https://themonroesun.com/monroe-police-reports-dui-outside-mcdonalds-2nd-arrest-in-goodwill-store-theft/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-23T04:57:40+00:00"
-        },
-        {
-          "title": "Town officials attend Kobza’s budget presentation for Monroe’s schools",
-          "url": "https://themonroesun.com/town-officials-attend-kobzas-budget-presentation-for-monroes-schools/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-22T16:17:32+00:00"
         }
       ]
     },
