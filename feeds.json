@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-24T22:55:49.965504+00:00",
+  "updated_at": "2026-12-25T06:00:18.832144+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis"
+    },
     {
       "source": "NPR",
       "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
@@ -12,24 +17,19 @@
       "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods"
     },
     {
-      "source": "NPR",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      "source": "BBC News",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
+      "title": "Royal Family to attend traditional service at Sandringham",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
