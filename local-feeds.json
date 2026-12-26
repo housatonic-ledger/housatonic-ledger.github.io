@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:56:12.633521+00:00",
+  "updated_at": "2026-12-26T05:54:00.824665+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -24,10 +24,10 @@
           "published_at": "2026-12-20T08:00:00+00:00"
         },
         {
-          "title": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnFuTURFaHpJTWRpREx5WTFtLUM5eG1uSEJ4N192ZWRHS1BqQkt1Vi16WWNpczhPSWRBYUZiTHdvd0gwYlVtLUNqZnRoNUNZZTJIT01zMjBZN0NXN1Y3Q2xnZDBjQzRZV1JFUnFEdjdpTjNzS0ptaTNJTW54TE9qVWhjY0ppLWc0V2dsazFTYVQ1NzhoQnFwTnZmOA?oc=5",
-          "source": "News-Times",
-          "published_at": "2026-12-15T08:00:00+00:00"
+          "title": "Silver Alert Issued For Newtown Teen *UPDATED*",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2MEJzSFh2TGJRMmJ6QXJZeDJDWS15RVJ1R2laSElTMVhrRUR0UUI3SVVXTEo0V3hOenFhZ1JpODJfUVB1ODdlcEFPak9BTmt2RVBJMlVBM2JSbGFhbXdGVjc3RWpyRDg0NWhDZTdrOS1halVuNG9VRW13bmFVUQ?oc=5",
+          "source": "The Newtown Bee",
+          "published_at": "2026-12-21T14:48:36+00:00"
         }
       ]
     },
@@ -35,6 +35,12 @@
       "name": "Monroe",
       "feed": "https://themonroesun.com/feed/",
       "items": [
+        {
+          "title": "The Barn to bring batting cages, athletic training to Main Street, Monroe",
+          "url": "https://themonroesun.com/the-barn-to-bring-batting-cages-athletic-training-to-main-street-monroe/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-26T05:47:06+00:00"
+        },
         {
           "title": "Scott breaks long jump record at Hillhouse Invitational Indoor Track Meet",
           "url": "https://themonroesun.com/scott-breaks-long-jump-record-at-hillhouse-invitational-indoor-track-meet/",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/masuk-boys-basketball-teams-tremendous-comeback-effort-falls-just-short/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-24T03:42:06+00:00"
-        },
-        {
-          "title": "Cybart’s natural hat-trick lifts Masuk hockey team to victory",
-          "url": "https://themonroesun.com/cybarts-natural-hat-trick-lifts-masuk-hockey-team-to-victory/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-24T03:22:52+00:00"
         }
       ]
     },
