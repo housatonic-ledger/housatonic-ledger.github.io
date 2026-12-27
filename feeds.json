@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-26T21:50:34.090124+00:00",
+  "updated_at": "2026-12-27T05:46:40.967974+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+      "source": "NPR",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    },
     {
       "source": "NPR",
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
     },
     {
-      "source": "NPR",
-      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns"
-    },
-    {
-      "source": "NPR",
-      "title": "Perspective: Another year, another chat with the man in the big red suit",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit"
+      "source": "BBC News",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-      "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC News",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
