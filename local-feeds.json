@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:36:11.072211+00:00",
+  "updated_at": "2026-12-28T22:28:56.927315+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,6 +36,12 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Storm Update: All of Monroe’s roads open, some without power",
+          "url": "https://themonroesun.com/storm-update-all-of-monroes-roads-open-some-without-power/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-28T20:48:09+00:00"
+        },
+        {
           "title": "Monroe Police Reports: Assault, indecent exposure and theft",
           "url": "https://themonroesun.com/monroe-police-reports-assault-indecent-exposure-and-theft/",
           "source": "The Monroe Sun",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/scott-breaks-long-jump-record-at-hillhouse-invitational-indoor-track-meet/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-24T22:02:36+00:00"
-        },
-        {
-          "title": "Power being restored, roads reopened in Monroe on Christmas Eve",
-          "url": "https://themonroesun.com/power-being-restored-roads-reopened-in-monroe-on-christmas-eve/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-24T20:54:55+00:00"
         }
       ]
     },
