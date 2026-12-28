@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:17:20.622029+00:00",
+  "updated_at": "2026-12-28T06:36:11.072211+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,6 +36,12 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Monroe Police Reports: Assault, indecent exposure and theft",
+          "url": "https://themonroesun.com/monroe-police-reports-assault-indecent-exposure-and-theft/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-27T23:27:47+00:00"
+        },
+        {
           "title": "The Barn to bring batting cages, athletic training to Main Street, Monroe",
           "url": "https://themonroesun.com/the-barn-to-bring-batting-cages-athletic-training-to-main-street-monroe/",
           "source": "The Monroe Sun",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/power-being-restored-roads-reopened-in-monroe-on-christmas-eve/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-24T20:54:55+00:00"
-        },
-        {
-          "title": "Masuk boys basketball team’s tremendous comeback effort falls just short",
-          "url": "https://themonroesun.com/masuk-boys-basketball-teams-tremendous-comeback-effort-falls-just-short/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-24T03:42:06+00:00"
         }
       ]
     },

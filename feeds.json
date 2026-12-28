@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-27T22:17:20.575060+00:00",
+  "updated_at": "2026-12-28T06:36:11.026908+00:00",
   "items": [
+    {
+      "source": "NPR",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+    },
     {
       "source": "NPR",
       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -12,14 +17,9 @@
       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     },
     {
-      "source": "NPR",
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-    },
-    {
       "source": "BBC News",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC News",
@@ -28,8 +28,8 @@
     },
     {
       "source": "BBC News",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     }
   ],
   "sources": [
