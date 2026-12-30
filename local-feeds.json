@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:58:10.332374+00:00",
+  "updated_at": "2026-12-30T06:29:15.303380+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -24,10 +24,10 @@
           "published_at": "2026-12-07T08:00:00+00:00"
         },
         {
-          "title": "Newtown High School (CT) Football",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTnpvWHVjYjNmSFIxNkx0dzJnTEVnajlzWlpEZE1aMTRVNHdqY01RaElMY2NwdHdzcXZjMFYzLTM5QUc3NUQ5eFoyMU9ZNlE3cmNnUDNnRW92NHZFZlR6SGJidWZEMkNxelI3Y093TlNjdw?oc=5",
-          "source": "MaxPreps",
-          "published_at": "2026-12-25T02:47:23+00:00"
+          "title": "Police Identify Driver Killed In Fiery Head-On Crash In Newtown",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3Q4Z09EWGpkc0N6bTVGaHdQWkhiMDRXUVlhMEZ0QjU5OGFyYnE4MnZ3UDgwUVVtc1Z0eENaeXNQMXo3QnlKTmFZZVNITkZVZDVsSXZvamkzNHFUZHYybk11bTFwUUFGQVFGVHhFZFFTcVBkT1dtZDZhS09uWm4zOUdqX3Bycm5JUzBscmJyWTNiejdJeEZj?oc=5",
+          "source": "Patch",
+          "published_at": "2026-12-16T08:00:00+00:00"
         }
       ]
     },
@@ -35,6 +35,18 @@
       "name": "Monroe",
       "feed": "https://themonroesun.com/feed/",
       "items": [
+        {
+          "title": "How Monroe Public Schools, police handle potential threats",
+          "url": "https://themonroesun.com/how-monroe-public-schools-police-handle-potential-threats/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-30T01:06:05+00:00"
+        },
+        {
+          "title": "Monroe Republicans should fill vacancy on the Board of Education",
+          "url": "https://themonroesun.com/monroe-republicans-should-fill-vacancy-on-the-board-of-education/",
+          "source": "The Monroe Sun",
+          "published_at": "2026-12-30T01:05:46+00:00"
+        },
         {
           "title": "Storm Update: All of Monroe’s roads open, some without power",
           "url": "https://themonroesun.com/storm-update-all-of-monroes-roads-open-some-without-power/",
@@ -46,18 +58,6 @@
           "url": "https://themonroesun.com/monroe-police-reports-assault-indecent-exposure-and-theft/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-27T23:27:47+00:00"
-        },
-        {
-          "title": "The Barn to bring batting cages, athletic training to Main Street, Monroe",
-          "url": "https://themonroesun.com/the-barn-to-bring-batting-cages-athletic-training-to-main-street-monroe/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-26T05:47:06+00:00"
-        },
-        {
-          "title": "Scott breaks long jump record at Hillhouse Invitational Indoor Track Meet",
-          "url": "https://themonroesun.com/scott-breaks-long-jump-record-at-hillhouse-invitational-indoor-track-meet/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-24T22:02:36+00:00"
         }
       ]
     },
@@ -66,15 +66,15 @@
       "feed": "https://news.google.com/rss/search?q=%22Brookfield%22%20Connecticut%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
         {
-          "title": "Man arrested after parking lot shooting in Brookfield that left one injured",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemVGWnlqSFpGMmE0UWdYS1FrTVV6OW5DdU9OajVHSF9YZURiTDVyU19XM1FNaklJSUVWSEgzbVBYREFrMmxkX3hHMTc5dTNHTURlUWNCaGVpX0dZcnJsS2Rkb3VxdjkxQWY2X25YUFRXLU0tTjMtbW9URkpud2FkY2tETkpuVnlPQXdMaWN1aFVUdHRTbnBhNVN1NlJkdFpiVkZnaHRfRWEtcFZCRnVtdXA2bGdZQdIBvgFBVV95cUxQb1RwMmRmYU9FRENsNkhTeVhMeXJKcVZyU0txR0ZOczI5bWZkWG1EcW5GMUhKd3VjZmdWS1RhNFZQaWRsSk9Hc3NScGIydTk2d09UcVVTckFDNFVLMFZkZThGSU5IeXpjcTEzbi1BTjNuX3MzaHhJV3BCN29XTmFtd1QzbkJKQ1hnZHhWVnNMSHRKSTBlSnpyMHZ1cTB4TXNWbG1VOFNacXNrdklJQ2xUbV9yeXVCaHZ6Nm9VaGpR?oc=5",
-          "source": "NBC Connecticut",
-          "published_at": "2026-12-11T08:00:00+00:00"
-        },
-        {
           "title": "1 Seriously Injured, Man Arrested In Shooting: Brookfield Police",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTJqa1ZOakJfd3hnSnVCLUVWanVwM0lBdU12dk9wUzJCS1JtbWRKb2ozVTMzX2hrS1ZJMmwwcHJZWFVVVVh0V1ZiUDF0WUJtdDZHLUlfTnluVDRwSHN5TVBLNEw1am90cVZjejlRS1ZhSDAyUnRYRDgzRnREWEU0SzhyRTRydDZjei1ILVoyODdoY2twNFlvNWhBMldadHJrTkE?oc=5",
           "source": "Patch",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        },
+        {
+          "title": "Man arrested after parking lot shooting in Brookfield that left one injured",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemVGWnlqSFpGMmE0UWdYS1FrTVV6OW5DdU9OajVHSF9YZURiTDVyU19XM1FNaklJSUVWSEgzbVBYREFrMmxkX3hHMTc5dTNHTURlUWNCaGVpX0dZcnJsS2Rkb3VxdjkxQWY2X25YUFRXLU0tTjMtbW9URkpud2FkY2tETkpuVnlPQXdMaWN1aFVUdHRTbnBhNVN1NlJkdFpiVkZnaHRfRWEtcFZCRnVtdXA2bGdZQdIBvgFBVV95cUxQb1RwMmRmYU9FRENsNkhTeVhMeXJKcVZyU0txR0ZOczI5bWZkWG1EcW5GMUhKd3VjZmdWS1RhNFZQaWRsSk9Hc3NScGIydTk2d09UcVVTckFDNFVLMFZkZThGSU5IeXpjcTEzbi1BTjNuX3MzaHhJV3BCN29XTmFtd1QzbkJKQ1hnZHhWVnNMSHRKSTBlSnpyMHZ1cTB4TXNWbG1VOFNacXNrdklJQ2xUbV9yeXVCaHZ6Nm9VaGpR?oc=5",
+          "source": "NBC Connecticut",
           "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
