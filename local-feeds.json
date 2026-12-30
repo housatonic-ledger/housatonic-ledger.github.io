@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:29:15.303380+00:00",
+  "updated_at": "2026-12-30T19:32:45.354576+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -12,12 +12,6 @@
           "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
-          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5",
-          "source": "WCVB",
-          "published_at": "2026-12-14T08:00:00+00:00"
-        },
-        {
           "title": "Sandy Hook Elementary School shooting | Facts & Timeline",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Y3BqdHM0SVRPbFNCNjZXLWpmZElyVWJLMHFCLW8xRFNxRmJLb3hCXzdlRC1zamN3YlY1dUV3VVltYW55LUNzT0gxLUdCWUtCQ1RoWnFSYVFaekpkQV85QTRKTFNIWWkwakplc3dDdmNDRE5nUko5c2pn?oc=5",
           "source": "Britannica",
@@ -28,6 +22,12 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3Q4Z09EWGpkc0N6bTVGaHdQWkhiMDRXUVlhMEZ0QjU5OGFyYnE4MnZ3UDgwUVVtc1Z0eENaeXNQMXo3QnlKTmFZZVNITkZVZDVsSXZvamkzNHFUZHYybk11bTFwUUFGQVFGVHhFZFFTcVBkT1dtZDZhS09uWm4zOUdqX3Bycm5JUzBscmJyWTNiejdJeEZj?oc=5",
           "source": "Patch",
           "published_at": "2026-12-16T08:00:00+00:00"
+        },
+        {
+          "title": "Newtown firefighters respond to flooded basement, wall collapse",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0RaS19MWm82Q1NQSWZGNmViZjhNMURBQWNxNnRJamNhSzllX0JIcy1MaHVhRXY4Z19oNGh0ZU1uZzZNQTJxU0lzQVdDaUFJQW5LeUMxWW4zMTRKUm44VWxFSzd6OW1hbnByaFltM1pNU0xZQTRHd1pZN2xKLXJJMldlNS1Qc2VuUmhEMUlvNHVXc1RvUUljZ0lwRFEteGNpR1hqSWE5QnU3Q1NFY21EUNIBtgFBVV95cUxPWXl4SmpYODJEdWYySU5TN05tY3J0RERQOEdsU1FLVDktNjItMDk3UnZ0SGlHT3Nja3NFZ2hNNEdPZl9RbE43akpvQmx0RlBReVlOX1VIazN0N1JEMmlzQ1ZkX2hGU0htVG5vZFJtdC15dkxhNmFKcTRQSldSUXVqLTNXdTR2RlBwaXNfZWpNdXJQTjUxUzliYkJ6clBtZWp2UDZoR3N5RkJMZHg1ZEs0Z0VZZkJrUQ?oc=5",
+          "source": "WTNH.com",
+          "published_at": "2026-12-25T03:52:05+00:00"
         }
       ]
     },
@@ -72,6 +72,12 @@
           "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
+          "title": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5",
+          "source": "News-Times",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        },
+        {
           "title": "Man arrested after parking lot shooting in Brookfield that left one injured",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemVGWnlqSFpGMmE0UWdYS1FrTVV6OW5DdU9OajVHSF9YZURiTDVyU19XM1FNaklJSUVWSEgzbVBYREFrMmxkX3hHMTc5dTNHTURlUWNCaGVpX0dZcnJsS2Rkb3VxdjkxQWY2X25YUFRXLU0tTjMtbW9URkpud2FkY2tETkpuVnlPQXdMaWN1aFVUdHRTbnBhNVN1NlJkdFpiVkZnaHRfRWEtcFZCRnVtdXA2bGdZQdIBvgFBVV95cUxQb1RwMmRmYU9FRENsNkhTeVhMeXJKcVZyU0txR0ZOczI5bWZkWG1EcW5GMUhKd3VjZmdWS1RhNFZQaWRsSk9Hc3NScGIydTk2d09UcVVTckFDNFVLMFZkZThGSU5IeXpjcTEzbi1BTjNuX3MzaHhJV3BCN29XTmFtd1QzbkJKQ1hnZHhWVnNMSHRKSTBlSnpyMHZ1cTB4TXNWbG1VOFNacXNrdklJQ2xUbV9yeXVCaHZ6Nm9VaGpR?oc=5",
           "source": "NBC Connecticut",
@@ -82,12 +88,6 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWl4RE1QZTVFcExBOWZEQm9GcW8tSENPdEJoNzg3T3diU25GcUdCay1mVWV3VjNvSkt4N1FJcTZGN2lybk4yS1FKdWQ2ei15UEZBZ0xuU1l4eGtCOHdLVUhIUF8tQVYwUlRrcnN5alA1ZDZndlY3R1E0YVlRbGJydlNQdk5wRUVoRzhXTkFBOFl3NUJvZk9mOE0tUW9LOFZkb3B3cklBRERBZVFCVXBqa2EzUThESTE4RExyWHR30gHDAUFVX3lxTE1XS0d6d0hnOWxYTDVuUmZVMXlWbU1Tdm5UV3dLUGctd1hIVEwzRGQyUXhiUE9zSFNNWGlDWGduMWhxZFFLX3ZBOXdqTUVnMy1MWGtDUmRJVUNlNkZOdWRlWU1Yc1pKdFRLYkR4ZGJOZ3Z0TWtUUW0welkzdENtQk4xS3JHcU5IRHU3TE5fVUwzVERWSTQ3VThXSHBrd1FlMXZXeXdiMWJYaEhSRHd3aVpTMWpYSFFNZHNERjJZN1NtR0Y3OA?oc=5",
           "source": "WTNH.com",
           "published_at": "2026-12-10T08:00:00+00:00"
-        },
-        {
-          "title": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5",
-          "source": "News-Times",
-          "published_at": "2026-12-11T08:00:00+00:00"
         }
       ]
     },
