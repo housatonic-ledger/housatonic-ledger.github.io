@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:53:01.607267+00:00",
+  "updated_at": "2027-01-02T06:17:45.183721+00:00",
   "towns": {
     "newtown": {
       "name": "Newtown",
@@ -36,6 +36,12 @@
       "feed": "https://themonroesun.com/feed/",
       "items": [
         {
+          "title": "Community News: ‘Edgerton Elves,’ Monroe Mad Dash, helping Loki …",
+          "url": "https://themonroesun.com/community-news-edgerton-elves-monroe-mad-dash-helping-loki/",
+          "source": "The Monroe Sun",
+          "published_at": "2027-01-02T02:03:14+00:00"
+        },
+        {
           "title": "Masuk girls basketball team heads into New Year on winning note",
           "url": "https://themonroesun.com/masuk-girls-basketball-team-heads-into-new-year-on-winning-note/",
           "source": "The Monroe Sun",
@@ -52,12 +58,6 @@
           "url": "https://themonroesun.com/how-monroe-public-schools-police-handle-potential-threats/",
           "source": "The Monroe Sun",
           "published_at": "2026-12-30T01:06:05+00:00"
-        },
-        {
-          "title": "Monroe Republicans should fill vacancy on the Board of Education",
-          "url": "https://themonroesun.com/monroe-republicans-should-fill-vacancy-on-the-board-of-education/",
-          "source": "The Monroe Sun",
-          "published_at": "2026-12-30T01:05:46+00:00"
         }
       ]
     },
